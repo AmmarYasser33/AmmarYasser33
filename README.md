@@ -1,11 +1,7 @@
-
-
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">, I'm Ammar Yasser Al-batawy</h1>
+<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">, I'm Ammar Yasser</h1>
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Full-stack%20web%20developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=fff&vCenter=true&size=22"></a>
-</p> 
-
-
+</p>
 
 ## 🙋‍♂️ About Me
 
@@ -21,12 +17,8 @@
 
 - ⚡ Fun fact **I read books and go to the GYM.**
 
-
 <br/>
 <br/>
-
-
-
 
 ## 🚀 Languages and Tools:
 
@@ -45,9 +37,10 @@
 <br/>
 
 ### Leetcode
+
   <div align="center">
 
-  ![LeetCode Stats](https://leetcode.card.workers.dev/ammar33?theme=auto&font=baloo&extension=null)
+![LeetCode Stats](https://leetcode.card.workers.dev/ammar33?theme=auto&font=baloo&extension=null)
 
   </div>
 
@@ -55,18 +48,18 @@
 <br/>
 
 ## 📊 My Github status
+
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AmmarYasser33)](https://github.com/anuraghazra/github-readme-stats)
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=AmmarYasser33&show_icons=true&locale=en" alt="Ammar Yasser" /></p>
 
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-
+<b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
 
 <br/>
 <br/>
-
 
 ## Connect with me:
+
 <p align="left">
 <a href="https://linkedin.com/in/ammar33" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ammar33" height="30" width="40" /></a>
 <a href="https://fb.com/ammar.yassr.3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ammar.yassr.3" height="30" width="40" /></a>
