@@ -13,7 +13,7 @@
 
 - 🔭 I’m currently a Back-end Engineer at [Beyond Apps Group](https://www.beyond-apps-group.com/)
 
-- 🌱 I’m currently learning **React**
+- 🌱 I’m currently learning **Next.js**
 
 - 👯 I’m looking to collaborate on **Open Source Projects**
 
