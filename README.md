@@ -36,24 +36,15 @@
 
 <br/>
 
-### Leetcode
+### LeetCode
 
   <div align="center">
 
-![LeetCode Stats](https://leetcode.card.workers.dev/ammar33?theme=auto&font=baloo&extension=null)
+![LeetCode stats for ammar33](https://leetcard.jacoblin.cool/ammar33)
+
+[View profile on LeetCode](https://leetcode.com/u/ammar33/)
 
   </div>
-
-<br/>
-<br/>
-
-## 📊 My Github status
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AmmarYasser33)](https://github.com/anuraghazra/github-readme-stats)
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=AmmarYasser33&show_icons=true&locale=en" alt="Ammar Yasser" /></p>
-
-<b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
 
 <br/>
 <br/>
@@ -62,5 +53,5 @@
 
 <p align="left">
 <a href="https://linkedin.com/in/ammar33" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ammar33" height="30" width="40" /></a>
-<a href="https://fb.com/ammar.yassr.3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ammar.yassr.3" height="30" width="40" /></a>
+<a href="https://www.facebook.com/ammar.33.yasser/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Ammar Yasser on Facebook" height="30" width="40" /></a>
 </p>
